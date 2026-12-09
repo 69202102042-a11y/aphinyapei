@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="th" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อภิญญา นาทองถม (เป้ย) | Portfolio อนามัยสิ่งแวดล้อม</title>
+    <meta name="description" content="แฟ้มสะสมผลงานออนไลน์ นางสาวอภิญญา นาทองถม คณะสาธารณสุขศาสตร์ สาขาอนามัยสิ่งแวดล้อม มหาวิทยาลัยมหาสารคาม">
+    
+    <!-- Google Fonts: Prompt & Inter สำหรับภาษาไทยและอังกฤษสไตล์โมเดิร์นมินิมอล -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Prompt:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- ตั้งค่า Tailwind Config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Prompt', 'Inter', 'sans-serif'],
+                        display: ['Inter', 'Prompt', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdf4',
+                            100: '#dcfce7',
+                            500: '#10b981', // Emerald Green สื่อถึงสิ่งแวดล้อมและสาธารณสุข
+                            600: '#059669',
+                            700: '#047857',
+                            900: '#064e3b',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Scrollbar & Subtle Effects */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f8fafc;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        .glass-nav {
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased selection:bg-brand-100 selection:text-brand-900">
+
+    <!-- Navigation Bar -->
+    <header class="fixed top-0 left-0 right-0 z-50 glass-nav border-b border-slate-200/70 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Name -->
+                <a href="#home" class="flex items-center gap-2.5 group">
+                    <div class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-display font-bold text-lg shadow-sm group-hover:bg-brand-700 transition">
+                        A
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-semibold text-slate-900 text-sm sm:text-base leading-tight">APHINYA.N</span>
+                        <span class="text-[11px] text-slate-500 font-light">Environmental Health</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Menu -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-slate-600">
+                    <a href="#about" class="hover:text-brand-600 transition">เกี่ยวกับฉัน</a>
+                    <a href="#education" class="hover:text-brand-600 transition">การศึกษา & เกรด</a>
+                    <a href="#activities" class="hover:text-brand-600 transition">กิจกรรม & ผลงาน</a>
+                    <a href="#certificates" class="hover:text-brand-600 transition">เกียรติบัตร</a>
+                    <a href="#contact" class="px-4 py-2 rounded-full bg-slate-900 text-white hover:bg-brand-600 transition shadow-sm">
+                        ติดต่อฉัน
+                    </a>
+                </nav>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" aria-label="เปิดเมนู" class="md:hidden p-2 rounded-lg text-slate-600 hover:bg-slate-100 focus:outline-none">
+                    <i data-lucide="menu" class="w-6 h-6"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-4 space-y-2 shadow-lg">
+            <a href="#about" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">เกี่ยวกับฉัน</a>
+            <a href="#education" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">การศึกษา & เกรด</a>
+            <a href="#activities" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">กิจกรรม & ผลงาน</a>
+            <a href="#certificates" class="block px-3 py-2.5 rounded-lg text-base font-medium text-slate-700 hover:bg-brand-50 hover:text-brand-600">เกียรติบัตร</a>
+            <a href="#contact" class="block px-3 py-2.5 rounded-lg text-base font-medium text-brand-600 bg-brand-50">ติดต่อฉัน</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-28 pb-16 md:pt-36 md:pb-24 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Text Content -->
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-brand-50 border border-brand-200/60 text-brand-700 text-xs sm:text-sm font-medium">
+                    <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
+                    PORTFOLIO • วท.บ. อนามัยสิ่งแวดล้อม
+                </div>
+                
+                <h1 class="text-3xl sm:text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+                    นางสาวอภิญญา นาทองถม
+                    <span class="block text-xl sm:text-2xl font-medium text-slate-500 mt-2 font-display">
+                        MISS APHINYA NATHONGTHOM (เป้ย)
+                    </span>
+                </h1>
+
+                <p class="text-slate-600 text-base sm:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0 font-light">
+                    มุ่งมั่นศึกษาต่อใน <strong class="font-medium text-slate-800">คณะสาธารณสุขศาสตร์ สาขาอนามัยสิ่งแวดล้อม มหาวิทยาลัยมหาสารคาม</strong> เพื่อนำความรู้ด้านการดูแล รักษา และฟื้นฟูระบบนิเวศ มาพัฒนาคุณภาพชีวิตและสุขภาพที่ดีของสังคมอย่างยั่งยืน
+                </p>
+
+                <!-- Quick Stats -->
+                <div class="grid grid-cols-3 gap-4 pt-2 max-w-md mx-auto lg:mx-0">
+                    <div class="bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-sm">
+                        <div class="text-xs text-slate-500">เกรดเฉลี่ย (GPAX)</div>
+                        <div class="text-xl sm:text-2xl font-bold text-brand-600 font-display mt-0.5">3.89</div>
+                    </div>
+                    <div class="bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-sm">
+                        <div class="text-xs text-slate-500">แผนการเรียน</div>
+                        <div class="text-sm sm:text-base font-semibold text-slate-800 mt-1.5">วิทย์ - คณิต</div>
+                    </div>
+                    <div class="bg-white p-3.5 rounded-2xl border border-slate-200/80 shadow-sm">
+                        <div class="text-xs text-slate-500">เกียรติบัตร</div>
+                        <div class="text-xl sm:text-2xl font-bold text-slate-800 font-display mt-0.5">9+</div>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#activities" class="px-6 py-3 rounded-xl bg-brand-600 text-white font-medium hover:bg-brand-700 transition shadow-sm flex items-center gap-2">
+                        <span>ดูผลงานและกิจกรรม</span>
+                        <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                    </a>
+                    <a href="#about" class="px-6 py-3 rounded-xl bg-white text-slate-700 border border-slate-200 font-medium hover:bg-slate-50 transition">
+                        ข้อมูลส่วนตัว
+                    </a>
+                </div>
+            </div>
+
+            <!-- Profile Visual Card -->
+            <div class="lg:col-span-5 flex justify-center">
+                <div class="relative w-full max-w-sm">
+                    <!-- Decorative Background Shapes -->
+                    <div class="absolute -inset-3 bg-gradient-to-tr from-brand-100 to-teal-50 rounded-3xl transform rotate-3 -z-10"></div>
+                    <div class="bg-white p-6 rounded-3xl border border-slate-200/80 shadow-xl space-y-5">
+                        <!-- Placeholder สำหรับรูปโปรไฟล์ (สามารถเปลี่ยนลิงก์รูปภาพจริงได้เมื่ออัปโหลดขึ้น GitHub) -->
+                        <div class="aspect-[4/5] w-full rounded-2xl overflow-hidden bg-slate-100 relative group">
+                            <img src="https://placehold.co/400x500/ecfdf5/047857?text=Aphinya+Photo" 
+                                 alt="นางสาวอภิญญา นาทองถม" 
+                                 class="w-full h-full object-cover object-center group-hover:scale-105 transition duration-500"
+                                 onerror="this.src='https://placehold.co/400x500/f1f5f9/475569?text=Profile+Image'">
+                            <div class="absolute bottom-3 left-3 right-3 bg-white/90 backdrop-blur-md p-3 rounded-xl border border-white/50 shadow-sm">
+                                <p class="text-xs font-medium text-brand-700">โรงเรียนยางตลาดวิทยาคาร</p>
+                                <p class="text-[11px] text-slate-500">อำเภอยางตลาด จังหวัดกาฬสินธุ์</p>
+                            </div>
+                        </div>
+
+                        <!-- Quote -->
+                        <blockquote class="text-center px-2">
+                            <p class="text-xs sm:text-sm italic text-slate-600">
+                                “อย่ากลัวที่จะล้มเหลว เพราะความล้มเหลวคือบันไดสู่ความสำเร็จ”
+                            </p>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Statement of Purpose & About Me Section -->
+    <section id="about" class="py-16 bg-white border-y border-slate-200/70 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto space-y-12">
+            <!-- Section Header -->
+            <div class="max-w-2xl">
+                <span class="text-brand-600 font-semibold text-xs tracking-wider uppercase">About Me & Vision</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ประวัติส่วนตัวและแรงบันดาลใจ</h2>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+                <!-- Statement of Purpose Card -->
+                <div class="lg:col-span-7 bg-slate-50 p-6 sm:p-8 rounded-3xl border border-slate-200/70 flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="w-10 h-10 rounded-xl bg-brand-100 text-brand-700 flex items-center justify-center">
+                            <i data-lucide="sprout" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="text-xl font-semibold text-slate-900">
+                            เหตุผลที่ต้องการเข้าศึกษาต่อใน “วท.บ. อนามัยสิ่งแวดล้อม”
+                        </h3>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base font-light">
+                            สวัสดีค่ะ ดิฉันนางสาวอภิญญา นาทองถม กำลังศึกษาอยู่ชั้นมัธยมศึกษาปีที่ 6 ที่โรงเรียนยางตลาดวิทยาคาร อำเภอยางตลาด จังหวัดกาฬสินธุ์ ดิฉันมีความตั้งใจในการเข้าศึกษาต่อใน <strong class="font-medium text-slate-800">คณะสาธารณสุขศาสตร์ สาขาอนามัยสิ่งแวดล้อม มหาวิทยาลัยมหาสารคาม</strong> 
+                        </p>
+                        <p class="text-slate-600 leading-relaxed text-sm sm:text-base font-light">
+                            เนื่องจากดิฉันมีความชื่นชอบและสนใจในด้านการรักษาและฟื้นฟูสิ่งแวดล้อม มุ่งหวังว่าจะศึกษาในสาขานี้ให้สำเร็จ เพื่อไปประกอบอาชีพในด้านการดูแล รักษา และฟื้นฟูระบบนิเวศและสิ่งแวดล้อมรอบตัว ไม่ว่าจะเป็นทรัพยากรน้ำหรืออากาศ เพื่อสุขภาพที่ดีของผู้คนในสังคม และนำความรู้ที่ได้มาสร้างประโยชน์ให้แก่ชุมชนและส่วนรวมต่อไปในอนาคต
+                        </p>
+                    </div>
+
+                    <!-- Skills & Talents -->
+                    <div class="pt-4 border-t border-slate-200/80">
+                        <h4 class="text-xs font-semibold text-slate-500 uppercase tracking-wider mb-3">ความสามารถพิเศษ & ทักษะ</h4>
+                        <div class="flex flex-wrap gap-2">
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 flex items-center gap-1.5">
+                                <i data-lucide="trophy" class="w-3.5 h-3.5 text-brand-600"></i> วอลเลย์บอล
+                            </span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 flex items-center gap-1.5">
+                                <i data-lucide="activity" class="w-3.5 h-3.5 text-brand-600"></i> แบดมินตัน
+                            </span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 flex items-center gap-1.5">
+                                <i data-lucide="pen-tool" class="w-3.5 h-3.5 text-brand-600"></i> คัดลายมือ
+                            </span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 flex items-center gap-1.5">
+                                <i data-lucide="file-text" class="w-3.5 h-3.5 text-brand-600"></i> เขียนเรียงความ
+                            </span>
+                            <span class="px-3 py-1.5 rounded-lg bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 flex items-center gap-1.5">
+                                <i data-lucide="heart-pulse" class="w-3.5 h-3.5 text-brand-600"></i> ปฐมพยาบาลเบื้องต้น & CPR
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Personal Info Details -->
+                <div class="lg:col-span-5 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm space-y-6">
+                    <h3 class="text-lg font-semibold text-slate-900 flex items-center gap-2">
+                        <i data-lucide="user" class="w-5 h-5 text-brand-600"></i>
+                        ข้อมูลส่วนบุคคล
+                    </h3>
+                    
+                    <dl class="space-y-3.5 text-sm">
+                        <div class="flex justify-between py-2 border-b border-slate-100">
+                            <dt class="text-slate-500">ชื่อ - นามสกุล</dt>
+                            <dd class="font-medium text-slate-900 text-right">นางสาวอภิญญา นาทองถม</dd>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-100">
+                            <dt class="text-slate-500">ชื่อเล่น / อายุ</dt>
+                            <dd class="font-medium text-slate-900 text-right">เป้ย • 18 ปี</dd>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-100">
+                            <dt class="text-slate-500">วันเกิด</dt>
+                            <dd class="font-medium text-slate-900 text-right">29 กรกฎาคม พ.ศ. 2550</dd>
+                        </div>
+                        <div class="flex justify-between py-2 border-b border-slate-100">
+                            <dt class="text-slate-500">สัญชาติ / เชื้อชาติ</dt>
+                            <dd class="font-medium text-slate-900 text-right">ไทย / ไทย</dd>
+                        </div>
+                        <div class="py-2 border-b border-slate-100">
+                            <dt class="text-slate-500 mb-1">ภูมิลำเนา</dt>
+                            <dd class="font-medium text-slate-800 text-xs sm:text-sm leading-relaxed">
+                                155 หมู่ 5 บ้านป่าลัน ต.ปงน้อย อ.ดอยหลวง จ.เชียงราย 57110
+                            </dd>
+                        </div>
+                        <div class="py-2">
+                            <dt class="text-slate-500 mb-1">ที่อยู่ปัจจุบัน</dt>
+                            <dd class="font-medium text-slate-800 text-xs sm:text-sm leading-relaxed">
+                                117 หมู่ 10 บ้านโคกใหญ่ ต.หัวนาคำ อ.ยางตลาด จ.กาฬสินธุ์ 46120
+                            </dd>
+                        </div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Academic Results Section -->
+    <section id="education" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto space-y-12">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+                <span class="text-brand-600 font-semibold text-xs tracking-wider uppercase">Academic Background</span>
+                <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ประวัติการศึกษาและผลการเรียน</h2>
+            </div>
+            <div class="inline-flex items-center gap-3 bg-white px-4 py-2.5 rounded-2xl border border-slate-200 shadow-sm">
+                <span class="text-xs text-slate-500">ผลการเรียนเฉลี่ยรวม (66.5 หน่วยกิต)</span>
+                <span class="text-lg font-bold text-brand-600 font-display">GPAX 3.89</span>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            <!-- Timeline (Left) -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="relative pl-6 border-l-2 border-brand-200 space-y-8">
+                    <!-- High School -->
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-brand-600 ring-4 ring-brand-50"></span>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <span class="text-xs font-semibold text-brand-600 bg-brand-50 px-2.5 py-1 rounded-md">มัธยมศึกษาตอนปลาย (ม.4 - ม.6)</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-2">โรงเรียนยางตลาดวิทยาคาร</h3>
+                            <p class="text-xs text-slate-500 mt-1">แผนการเรียน วิทยาศาสตร์ - คณิตศาสตร์</p>
+                            <p class="text-xs text-slate-400 mt-0.5">ต.ยางตลาด อ.ยางตลาด จ.กาฬสินธุ์</p>
+                        </div>
+                    </div>
+
+                    <!-- Junior High School -->
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-slate-50"></span>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">มัธยมศึกษาตอนต้น (ม.1 - ม.3)</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-2">โรงเรียนโคกค่ายโคกใหญ่วิทยา</h3>
+                            <p class="text-xs text-slate-400 mt-1">ต.หัวนาคำ อ.ยางตลาด จ.กาฬสินธุ์</p>
+                        </div>
+                    </div>
+
+                    <!-- Primary School -->
+                    <div class="relative">
+                        <span class="absolute -left-[31px] top-1 w-4 h-4 rounded-full bg-slate-300 ring-4 ring-slate-50"></span>
+                        <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm">
+                            <span class="text-xs font-medium text-slate-500 bg-slate-100 px-2.5 py-1 rounded-md">ระดับประถมศึกษา (ป.1 - ป.6)</span>
+                            <h3 class="text-base font-bold text-slate-900 mt-2">โรงเรียนโคกค่ายโคกใหญ่วิทยา</h3>
+                            <p class="text-xs text-slate-400 mt-1">ต.หัวนาคำ อ.ยางตลาด จ.กาฬสินธุ์</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subject Grades Breakdown (Right) -->
+            <div class="lg:col-span-7 bg-white p-6 sm:p-8 rounded-3xl border border-slate-200/80 shadow-sm">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-lg font-semibold text-slate-900">สรุปผลการเรียนรายกลุ่มสาระฯ (ปพ.1)</h3>
+                    <span class="text-xs text-slate-400">ระดับชั้นมัธยมศึกษาตอนปลาย</span>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Science & Tech -->
+                    <div class="p-4 rounded-2xl bg-brand-50/60 border border-brand-100">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <span class="text-sm font-semibold text-slate-800">วิทยาศาสตร์และเทคโนโลยี</span>
+                            <span class="text-base font-bold text-brand-700 font-display">3.91</span>
+                        </div>
+                        <div class="w-full bg-brand-200/50 rounded-full h-1.5">
+                            <div class="bg-brand-600 h-1.5 rounded-full" style="width: 97.7%"></div>
+                        </div>
+                        <span class="text-[11px] text-slate-500 mt-1 block">23.0 หน่วยกิต</span>
+                    </div>
+
+                    <!-- Math -->
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <span class="text-sm font-semibold text-slate-800">คณิตศาสตร์</span>
+                            <span class="text-base font-bold text-slate-800 font-display">3.77</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-1.5">
+                            <div class="bg-slate-700 h-1.5 rounded-full" style="width: 94.2%"></div>
+                        </div>
+                        <span class="text-[11px] text-slate-500 mt-1 block">10.0 หน่วยกิต</span>
+                    </div>
+
+                    <!-- Foreign Language -->
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <span class="text-sm font-semibold text-slate-800">ภาษาต่างประเทศ</span>
+                            <span class="text-base font-bold text-slate-800 font-display">3.86</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-1.5">
+                            <div class="bg-slate-700 h-1.5 rounded-full" style="width: 96.5%"></div>
+                        </div>
+                        <span class="text-[11px] text-slate-500 mt-1 block">13.0 หน่วยกิต</span>
+                    </div>
+
+                    <!-- Thai & Career -->
+                    <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+                        <div class="flex justify-between items-center mb-1.5">
+                            <span class="text-sm font-semibold text-slate-800">ภาษาไทย / การงานอาชีพ</span>
+                            <span class="text-base font-bold text-slate-800 font-display">3.87</span>
+                        </div>
+                        <div class="w-full bg-slate-200 rounded-full h-1.5">
+                            <div class="bg-slate-700 h-1.5 rounded-full" style="width: 96.7%"></div>
+                        </div>
+                        <span class="text-[11px] text-slate-500 mt-1 block">4.0 / 2.0 หน่วยกิต</span>
+                    </div>
+
+                    <!-- 4.00 Subjects -->
+                    <div class="sm:col-span-2 p-4 rounded-2xl bg-slate-50 border border-slate-100 flex flex-wrap items-center justify-between gap-2">
+                        <div>
+                            <span class="text-sm font-semibold text-slate-800 block">กลุ่มสาระฯ ที่ได้ผลการเรียน 4.00</span>
+                            <span class="text-xs text-slate-500">สังคมศึกษาฯ (6.0) • สุขศึกษาฯ (4.5) • ศิลปะ (2.0) • การศึกษาค้นคว้า IS (2.0)</span>
+                        </div>
+                        <span class="px-3 py-1 rounded-lg bg-emerald-100 text-emerald-800 font-bold font-display text-sm">4.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activities & Experience Section with Filter -->
+    <section id="activities" class="py-16 bg-white border-y border-slate-200/70 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto space-y-10">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+                <div>
+                    <span class="text-brand-600 font-semibold text-xs tracking-wider uppercase">Experiences & Activities</span>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">ประสบการณ์และกิจกรรมที่เข้าร่วม</h2>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap gap-2" id="activity-filters">
+                    <button data-filter="all" class="filter-btn active px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-slate-900 text-white transition">
+                        ทั้งหมด
+                    </button>
+                    <button data-filter="health" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">
+                        สาธารณสุข & พยาบาล
+                    </button>
+                    <button data-filter="env" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">
+                        สิ่งแวดล้อม
+                    </button>
+                    <button data-filter="volunteer" class="filter-btn px-4 py-2 rounded-full text-xs sm:text-sm font-medium bg-slate-100 text-slate-600 hover:bg-slate-200 transition">
+                        จิตอาสา & ผู้นำ
+                    </button>
+                </div>
+            </div>
+
+            <!-- Activity Cards Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="activity-grid">
+                
+                <!-- Card 1: Hospital Internship -->
+                <article data-category="health" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-rose-100 text-rose-700">ฝึกประสบการณ์วิชาชีพ</span>
+                            <span class="text-xs text-slate-400">ต.ค. 2566</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            ฝึกประสบการณ์ “พยาบาล” ณ โรงพยาบาลยางตลาด
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            เรียนรู้และฝึกทักษะพื้นฐานทางการพยาบาล วัดไข้ วัดความดันโลหิต ดูแลผู้ป่วยอุบัติเหตุและโรคเรื้อรังภายใต้คำแนะนำของพยาบาลวิชาชีพอย่างใกล้ชิด
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> รพ.ยางตลาด จ.กาฬสินธุ์
+                    </div>
+                </article>
+
+                <!-- Card 2: ECO-SCHOOL -->
+                <article data-category="env" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-emerald-100 text-emerald-700">สิ่งแวดล้อม</span>
+                            <span class="text-xs text-slate-400">2568</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            อบรมเชิงปฏิบัติการ ECO-SCHOOL (บันได 7 ขั้น)
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            เรียนรู้เกี่ยวกับระบบนิเวศโดยรอบผ่านการสำรวจ สังเกต และวิเคราะห์สิ่งแวดล้อมอย่างใกล้ชิด พร้อมฝึกตั้งโจทย์และหาแนวทางแก้ไขปัญหาสิ่งแวดล้อมในโรงเรียน
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> โรงเรียนยางตลาดวิทยาคาร
+                    </div>
+                </article>
+
+                <!-- Card 3: Tree Planting -->
+                <article data-category="env" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-emerald-100 text-emerald-700">อนุรักษ์สิ่งแวดล้อม</span>
+                            <span class="text-xs text-slate-400">ครบรอบ 49 ปี รร.</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            ปลูกต้นไม้และฟื้นฟูภูมิทัศน์รอบบริเวณโรงเรียน
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ร่วมปลูกต้นไม้และทำความสะอาดพื้นที่สีเขียว เนื่องในโอกาสครบรอบ 49 ปี โรงเรียนยางตลาดวิทยาคาร เพื่อสร้างบรรยากาศที่ร่มรื่นและยั่งยืน
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> โรงเรียนยางตลาดวิทยาคาร
+                    </div>
+                </article>
+
+                <!-- Card 4: CPR & First Aid -->
+                <article data-category="health" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-sky-100 text-sky-700">ผู้นำ & กู้ชีพ</span>
+                            <span class="text-xs text-slate-400">อาสาสมัครฉุกเฉิน</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            อบรมอาสาสมัครทีมฉุกเฉิน: ปฐมพยาบาลและ CPR
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ฝึกปฏิบัติจริงในการช่วยฟื้นคืนชีพขั้นสูง (CPR) และการปฐมพยาบาลเบื้องต้น เพื่อเตรียมพร้อมช่วยเหลือผู้ประสบเหตุฉุกเฉินในชุมชนได้อย่างถูกต้อง
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> โรงเรียนยางตลาดวิทยาคาร
+                    </div>
+                </article>
+
+                <!-- Card 5: Blood Donation Volunteer -->
+                <article data-category="volunteer" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-amber-100 text-amber-700">จิตอาสาสภากาชาด</span>
+                            <span class="text-xs text-slate-400">ส.ค. 2566</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            จิตอาสากิจกรรมรับบริจาคโลหิต สภากาชาดไทย
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ปฏิบัติหน้าที่ร่วมกับชุมนุมอาสาพยาบาล อำนวยความสะดวก แจกน้ำดื่ม และดูแลผู้บริจาคโลหิต ร่วมกับภาคบริการโลหิตแห่งชาติที่ 6 จ.ขอนแก่น
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> สภากาชาดไทย ภาค 6
+                    </div>
+                </article>
+
+                <!-- Card 6: Dental Health Campaign -->
+                <article data-category="health" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-purple-100 text-purple-700">ส่งเสริมสุขภาพ</span>
+                            <span class="text-xs text-slate-400">2568</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            พี่สตาฟโครงการ “พี่ มข. น้องยางตลาด ยิ้มสวยสดใส”
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ร่วมกับคณะทันตแพทยศาสตร์ ม.ขอนแก่น ดูแลฐานความรู้ สาธิตการแปรงฟันและใช้ไหมขัดฟันอย่างถูกวิธีในกิจกรรมรณรงค์ฟันสะอาด เหงือกแข็งแรง
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> รร.ยางตลาดวิทยาคาร
+                    </div>
+                </article>
+
+                <!-- Card 7: Youth Health Representative -->
+                <article data-category="volunteer" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-indigo-100 text-indigo-700">ตัวแทนชุมนุม</span>
+                            <span class="text-xs text-slate-400">ขอนแก่นฮอลล์</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            ตัวแทนชุมนุม “หมอประจำโรงเรียน” วัยรุ่นยุคใหม่ใส่ใจสุขภาพ
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            เข้าร่วมเสวนา “วัยรุ่นยุคใหม่ ใส่ใจสุขภาพ รักเป็น ป้องกันเป็น” ณ เซ็นทรัลพลาซา ขอนแก่น เพื่อนำความรู้มาเผยแพร่และสร้างความตระหนักรู้แก่เยาวชน
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> เซ็นทรัลพลาซา ขอนแก่น
+                    </div>
+                </article>
+
+                <!-- Card 8: Safe Kids Kalasin -->
+                <article data-category="volunteer" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-teal-100 text-teal-700">พัฒนาทักษะผู้นำ</span>
+                            <span class="text-xs text-slate-400">ส.ค. 2568</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            อบรม “ทักษะคิด ฝ่าวิกฤตความรุนแรง” (Safe Kids)
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            เสริมสร้างทักษะการคิดเชิงสร้างสรรค์ การแก้ปัญหาอย่างมีสติ เพื่อสร้างสภาพแวดล้อมการเรียนรู้ในสถานศึกษาที่ปลอดภัยสำหรับทุกคน
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> จ.กาฬสินธุ์
+                    </div>
+                </article>
+
+                <!-- Card 9: Red Cross Youth Teaching -->
+                <article data-category="volunteer" class="activity-card group bg-slate-50 rounded-3xl border border-slate-200/80 overflow-hidden hover:shadow-md transition duration-300 flex flex-col">
+                    <div class="p-6 flex-1 space-y-4">
+                        <div class="flex items-center justify-between">
+                            <span class="px-3 py-1 rounded-full text-[11px] font-medium bg-amber-100 text-amber-700">ยุวกาชาดจิตอาสา</span>
+                            <span class="text-xs text-slate-400">จิตอาสาชุมชน</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-slate-900 group-hover:text-brand-600 transition">
+                            อาสาฝึกสอนน้องประถม & บริจาคสิ่งของเพื่อสังคม
+                        </h3>
+                        <p class="text-sm text-slate-600 font-light leading-relaxed">
+                            ร่วมชุมนุมยุวกาชาดสอนภาษาไทยน้อง ป.2 ณ รร.ผดุงราษฎร์วิทยา รวมถึงร่วมบริจาคข้าวสารอาหารแห้งช่วยเหลือผู้ยากไร้และทหารชายแดน
+                        </p>
+                    </div>
+                    <div class="px-6 py-3.5 bg-white border-t border-slate-100 text-xs text-slate-500 flex items-center gap-1.5">
+                        <i data-lucide="map-pin" class="w-3.5 h-3.5 text-brand-600"></i> อ.ยางตลาด จ.กาฬสินธุ์
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificates Section -->
+    <section id="certificates" class="py-16 px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto space-y-10">
+        <div>
+            <span class="text-brand-600 font-semibold text-xs tracking-wider uppercase">Certificates & Honors</span>
+            <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 mt-1">เกียรติบัตรที่ได้รับ</h2>
+            <p class="text-slate-500 text-sm mt-2">รวบรวมเกียรติบัตรด้านสาธารณสุข สิ่งแวดล้อม การแพทย์ฉุกเฉิน และจิตอาสา</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            <!-- Cert 1 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">10 กุมภาพันธ์ 2568</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">โครงการส่งเสริมสุขภาพ “พี่ มข. น้องยางตลาด ยิ้มสวยสดใส ไร้ที่ติ”</h3>
+                    <p class="text-xs text-slate-500 mt-1">คณะทันตแพทยศาสตร์ มหาวิทยาลัยขอนแก่น</p>
+                </div>
+            </div>
+
+            <!-- Cert 2 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">มิถุนายน 2568</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">การอบรมโครงการโรงเรียนอีโคสคูล (ECO-SCHOOL) หัวข้อบันได 7 ขั้น</h3>
+                    <p class="text-xs text-slate-500 mt-1">โรงเรียนยางตลาดวิทยาคาร ร่วมกับเครือข่ายอีโคสคูล</p>
+                </div>
+            </div>
+
+            <!-- Cert 3 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">8 สิงหาคม 2567</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">อบรมเชิงปฏิบัติการ “อย.น้อยบอกต่อ สอนน้อง ให้รู้ทันภัยผลิตภัณฑ์สุขภาพ”</h3>
+                    <p class="text-xs text-slate-500 mt-1">สำนักงานสาธารณสุขจังหวัดกาฬสินธุ์ กระทรวงสาธารณสุข</p>
+                </div>
+            </div>
+
+            <!-- Cert 4 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">8 กรกฎาคม 2567</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">อบรมเชิงปฏิบัติการสถานีบริการสุขภาพด้วยตนเอง (Health Station at School)</h3>
+                    <p class="text-xs text-slate-500 mt-1">ศูนย์อนามัยที่ 7 ขอนแก่น กรมอนามัย</p>
+                </div>
+            </div>
+
+            <!-- Cert 5 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">25 มิถุนายน 2567</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">อบรมสัปดาห์เภสัชกรรม “เรื่องยา วางใจเภสัชกร” และโครงการ อย.น้อย</h3>
+                    <p class="text-xs text-slate-500 mt-1">สำนักงานสาธารณสุขอำเภอยางตลาด</p>
+                </div>
+            </div>
+
+            <!-- Cert 6 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">9 กุมภาพันธ์ 2567</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">โครงการ “บวร ร่วมใจสร้างชุมชนคุณธรรม (การฝึกอบรมพัฒนาจิตใจ)”</h3>
+                    <p class="text-xs text-slate-500 mt-1">กองอำนวยการรักษาความมั่นคงภายในจังหวัดกาฬสินธุ์</p>
+                </div>
+            </div>
+
+            <!-- Cert 7 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">2 - 4 ตุลาคม 2566</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">เกียรติบัตรผ่านการฝึกงานเพื่อหาประสบการณ์ ณ โรงพยาบาลยางตลาด</h3>
+                    <p class="text-xs text-slate-500 mt-1">โรงพยาบาลยางตลาด จังหวัดกาฬสินธุ์</p>
+                </div>
+            </div>
+
+            <!-- Cert 8 -->
+            <div class="bg-white p-5 rounded-2xl border border-slate-200/80 shadow-sm hover:border-brand-400 transition flex items-start gap-4">
+                <div class="w-10 h-10 rounded-xl bg-brand-50 text-brand-600 flex items-center justify-center shrink-0 mt-0.5">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                </div>
+                <div>
+                    <span class="text-[11px] font-medium text-brand-600">7 สิงหาคม 2566</span>
+                    <h3 class="text-sm font-bold text-slate-900 mt-0.5">ใบประกาศเกียรติคุณจิตอาสาช่วยเหลือกิจกรรมบริจาคโลหิต</h3>
+                    <p class="text-xs text-slate-500 mt-1">ภาคบริการโลหิตแห่งชาติที่ 6 จ.ขอนแก่น สภากาชาดไทย</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-12 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-6xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-slate-800">
+                <!-- Left Info -->
+                <div class="md:col-span-6 space-y-4">
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-9 h-9 rounded-xl bg-brand-600 text-white flex items-center justify-center font-display font-bold text-lg">
+                            A
+                        </div>
+                        <span class="font-semibold text-white text-lg">นางสาวอภิญญา นาทองถม</span>
+                    </div>
+                    <p class="text-sm text-slate-400 font-light max-w-md leading-relaxed">
+                        ขอบคุณคณะกรรมการทุกท่านที่สละเวลาพิจารณาแฟ้มสะสมผลงานออนไลน์ฉบับนี้ ดิฉันพร้อมที่จะเรียนรู้และพัฒนาตนเองในสาขาอนามัยสิ่งแวดล้อม มหาวิทยาลัยมหาสารคาม อย่างเต็มความสามารถ
+                    </p>
+                </div>
+
+                <!-- Right Contact Cards -->
+                <div class="md:col-span-6 space-y-4">
+                    <h3 class="text-sm font-semibold text-white uppercase tracking-wider">ช่องทางการติดต่อ</h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <!-- Phone -->
+                        <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700/80 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-brand-500/20 text-brand-400 flex items-center justify-center">
+                                    <i data-lucide="phone" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <span class="text-[11px] text-slate-400 block">เบอร์โทรศัพท์</span>
+                                    <a href="tel:0642653486" class="text-sm font-medium text-white hover:text-brand-400">064-265-3486</a>
+                                </div>
+                            </div>
+                            <button onclick="copyText('064-265-3486', 'คัดลอกเบอร์โทรศัพท์แล้ว')" aria-label="คัดลอกเบอร์โทร" class="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-slate-700 transition">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+
+                        <!-- Facebook -->
+                        <div class="bg-slate-800/80 p-4 rounded-2xl border border-slate-700/80 flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <div class="w-9 h-9 rounded-lg bg-blue-500/20 text-blue-400 flex items-center justify-center">
+                                    <i data-lucide="facebook" class="w-4 h-4"></i>
+                                </div>
+                                <div>
+                                    <span class="text-[11px] text-slate-400 block">Facebook</span>
+                                    <span class="text-xs font-medium text-white">APHINYA NATHONGTHOM</span>
+                                </div>
+                            </div>
+                            <button onclick="copyText('APHINYA NATHONGTHOM', 'คัดลอกชื่อ Facebook แล้ว')" aria-label="คัดลอก Facebook" class="p-2 text-slate-400 hover:text-white rounded-lg hover:bg-slate-700 transition">
+                                <i data-lucide="copy" class="w-4 h-4"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>© 2026 Aphinya Nathongthom. All rights reserved.</p>
+                <p>ออกแบบสำหรับ วท.บ.อนามัยสิ่งแวดล้อม คณะสาธารณสุขศาสตร์ มมส.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (แทนการใช้ alert()) -->
+    <div id="toast" class="fixed bottom-5 right-5 z-50 transform translate-y-20 opacity-0 transition-all duration-300 bg-slate-800 text-white px-4 py-3 rounded-xl shadow-lg border border-slate-700 flex items-center gap-2.5 text-sm">
+        <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-400"></i>
+        <span id="toast-msg">คัดลอกข้อมูลสำเร็จ</span>
+    </div>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // 1. Initialize Lucide Icons
+        lucide.createIcons();
+
+        // 2. Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // ปิดเมนูมือถืออัตโนมัติเมื่อคลิกลิงก์
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // 3. Activity Category Filter
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const activityCards = document.querySelectorAll('.activity-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                // อัปเดตสถานะปุ่ม Active
+                filterBtns.forEach(b => {
+                    b.classList.remove('bg-slate-900', 'text-white');
+                    b.classList.add('bg-slate-100', 'text-slate-600');
+                });
+                btn.classList.remove('bg-slate-100', 'text-slate-600');
+                btn.classList.add('bg-slate-900', 'text-white');
+
+                const filterValue = btn.getAttribute('data-filter');
+
+                activityCards.forEach(card => {
+                    if (filterValue === 'all' || card.getAttribute('data-category') === filterValue) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // 4. Copy to Clipboard Function with Custom Toast
+        function copyText(text, message) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast(message);
+            } catch (err) {
+                console.error('Copy failed', err);
+            }
+            document.body.removeChild(tempInput);
+        }
+
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            toastMsg.textContent = msg;
+            toast.classList.remove('translate-y-20', 'opacity-0');
+            
+            setTimeout(() => {
+                toast.classList.add('translate-y-20', 'opacity-0');
+            }, 2500);
+        }
+    </script>
+</body>
+</html>
